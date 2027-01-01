@@ -256,7 +256,9 @@ window.O1A_DATA = {
         { id: "ex1", text: "Form G-28, Form I-129 + O/P Supplement, Form I-907 (Premium Processing)" },
         { id: "ex2", text: "Written Advisory Opinion / Peer-Group Consultation Letter + Consultant CV (8 CFR § 214.2(o)(5))" },
         { id: "ex3", text: "20–30 page O-1A Legal Support Brief (Step 1 + Step 2 Kazarian Totality)" },
-        { id: "ex4", text: "Ph.D. Diploma & Transcripts (Univ. of Memphis), CV, Passport/I-94/Status records" }
+        { id: "ex4", text: "Ph.D. Diploma & Transcripts (Univ. of Memphis), CV, Passport/I-94/Status records" },
+        { id: "ex15", text: "3-Year Forward R&D Itinerary at ATS (2027–2030 projects, cold plates, webinars, white papers)" },
+        { id: "ex16", text: "USCIS Fee & Status Check: Confirm COS vs Consular, visa expiry, and ATS FTE count (small-employer fee)" }
       ]
     },
     {
@@ -277,7 +279,7 @@ window.O1A_DATA = {
       tab: "Tab D — Criterion 7 (Critical Role at ATS)",
       items: [
         { id: "ex9", text: "Signed ATS Executive Declaration + R&D Org Chart (bridging MTS 2 title)" },
-        { id: "ex10", text: "Redacted cold-plate CFD reports / test validation summaries" },
+        { id: "ex10", text: "Redacted cold-plate CFD reports / test validation summaries / any ATS invention disclosures or patents" },
         { id: "ex11", text: "ATS Distinguished Reputation packet (founded 1989, patents, clients, press)" }
       ]
     },

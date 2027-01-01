@@ -476,14 +476,18 @@
     const totalTasks = D.phases.reduce((acc, p) => acc + p.tasks.length, 0);
     const doneTasks = Object.values(state.tasksDone).filter(Boolean).length;
 
+    const totalSprintTasks = D.sprints.reduce((acc, s) => acc + s.tasks.length, 0);
+    const doneSprintTasks = Object.values(state.sprintTasksDone).filter(Boolean).length;
+
     const totalEx = D.exhibits.reduce((acc, g) => acc + g.items.length, 0);
     const doneEx = Object.values(state.exhibitsDone).filter(Boolean).length;
 
     const completedReviews = state.reviews.filter((r) => r.status === "Completed").length;
     const signedLetters = state.letters.filter((l) => l.status === "Signed + CV Received").length;
 
+    const taskRatio = (doneTasks + doneSprintTasks) / Math.max(1, totalTasks + totalSprintTasks);
     const pct = Math.round(
-      ((doneTasks / Math.max(1, totalTasks)) * 0.3 +
+      (taskRatio * 0.3 +
         (doneEx / Math.max(1, totalEx)) * 0.25 +
         (Math.min(completedReviews, 10) / 10) * 0.25 +
         (Math.min(signedLetters, 6) / 6) * 0.2) *
