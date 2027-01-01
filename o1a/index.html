@@ -57,6 +57,7 @@
           <button type="button" role="tab" id="tab-judging" aria-selected="false" data-tab="judging">3. Peer Review Blitz</button>
           <button type="button" role="tab" id="tab-letters" aria-selected="false" data-tab="letters">4. 6 Expert Letters</button>
           <button type="button" role="tab" id="tab-exhibits" aria-selected="false" data-tab="exhibits">5. Exhibits &amp; RFE Red-Team</button>
+          <button type="button" role="tab" id="tab-sprints" aria-selected="false" data-tab="sprints">6. 2-Week Sprints (120d)</button>
         </div>
       </div>
       <div class="toolbar-actions">
@@ -206,6 +207,43 @@
               <div id="rfe-container" class="phases-stack"></div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="panel-sprints" aria-labelledby="tab-sprints" hidden>
+        <div class="panel-inner">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">120-Day Follow-to-the-T Schedule (8 × 2-Week Sprints)</h2>
+              <p class="muted">Goal: Lock <strong>3+ rock-solid O-1A criteria</strong> (Authorship + Judging + ATS Critical Role, plus Original Contributions buffer) by <strong>April 30, 2027</strong>. Log every piece of evidence right here.</p>
+            </div>
+            <div class="filter-row">
+              <select id="sprint-filter" aria-label="Filter sprints">
+                <option value="all">All Sprints (1–8 + May/Jun)</option>
+                <option value="pending">Sprints with Pending Tasks</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="card" style="margin-bottom: 1rem;">
+            <h3>ATS Publications &amp; Webinars Tracker (4 Monthly White Papers + 2 Webinars by June)</h3>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Deliverable</th>
+                    <th>Target Month</th>
+                    <th>O-1A Criterion</th>
+                    <th>Status</th>
+                    <th>Evidence Link / Metrics (Downloads, Attendees, URL)</th>
+                  </tr>
+                </thead>
+                <tbody id="ats-deliverables-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div id="sprints-container" class="phases-stack"></div>
         </div>
       </section>
     </main>

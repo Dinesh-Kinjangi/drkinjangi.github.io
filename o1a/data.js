@@ -351,5 +351,120 @@ Thank you very much for considering this.
 
 Best regards,
 Dinesh Kumar Kinjangi, Ph.D.`
-  }
+  },
+
+  atsDeliverables: [
+    { id: "ad1", title: "ATS White Paper #1 (Jan): High-Heat-Flux Cold Plate CFD & Flow Maldistribution", month: "Jan 2027", criterion: "Crit 7 / Crit 6", status: "Planned", metrics: "" },
+    { id: "ad2", title: "ATS White Paper #2 (Feb): Liquid Cooling Loop & CDU Pressure-Drop Optimization", month: "Feb 2027", criterion: "Crit 7 / Crit 6", status: "Planned", metrics: "" },
+    { id: "ad3", title: "ATS Webinar #1: Liquid Cold Plate Design & CFD for AI/HPC Servers", month: "Mar 2027", criterion: "Crit 7 / Crit 5 / Crit 3", status: "Planned", metrics: "" },
+    { id: "ad4", title: "ATS White Paper #3 (Mar): Turbulent Mixing & Conjugate Heat Transfer in Microchannels", month: "Mar 2027", criterion: "Crit 7 / Crit 6", status: "Planned", metrics: "" },
+    { id: "ad5", title: "ATS White Paper #4 (Apr): Two-Phase / Immersion & Next-Gen AI Rack Thermal Benchmarks", month: "Apr 2027", criterion: "Crit 7 / Crit 6", status: "Planned", metrics: "" },
+    { id: "ad6", title: "ATS Webinar #2: Advanced Thermal Validation, DFM & Automated CFD Workflows", month: "May/Jun 2027", criterion: "Crit 7 / Crit 5", status: "Planned", metrics: "" }
+  ],
+
+  sprints: [
+    {
+      id: "sp1",
+      title: "Sprint 1 (Days 1–14): Legal Lock, ITherm Blitz & Jan White Paper",
+      dates: "Jan 1 – Jan 14, 2027",
+      pillar: "Setup + Judging + Crit 7",
+      tasks: [
+        { id: "s1t1", owner: "ATS / HR", text: "Day 1–3: Confirm ATS HR/VP sponsorship for O-1A (I-129 + I-907) & lock FlowAgents as non-commercial." },
+        { id: "s1t2", owner: "Dinesh", text: "Day 2–4: Email IEEE ITherm 2027 Track Chairs (drafts due Jan 4) + 15 IEEE/Elsevier/ASME editors for 7–10 day reviews." },
+        { id: "s1t3", owner: "Dinesh", text: "Day 5–7: Audit 2026 W-2 + 2027 comp vs. BLS SOC 17-2141 (Boston MSA 90th percentile) to test Backup Criterion 8." },
+        { id: "s1t4", owner: "Dinesh", text: "Day 8–14: Draft & submit ATS White Paper #1 (Jan) for Qpedia / ATS publication + pitch Webinar #1 date for March." }
+      ]
+    },
+    {
+      id: "sp2",
+      title: "Sprint 2 (Days 15–28): First Wave Reviews, Citations & Dependent Letters",
+      dates: "Jan 15 – Jan 28, 2027",
+      pillar: "Judging + Crit 5 + Crit 6",
+      tasks: [
+        { id: "s2t1", owner: "Dinesh", text: "Day 15–21: Complete first 2–3 peer reviews (IEEE Access / Elsevier / ITherm) & save 4-part proof PDFs." },
+        { id: "s2t2", owner: "Dinesh", text: "Day 18–24: Email ASME SHTC & FEDSM 2027 organizers (papers due Feb 2) offering immediate CFD/cooling reviews." },
+        { id: "s2t3", owner: "Dinesh", text: "Day 22–28: Export Google Scholar + WoS + Scopus citations (41+), strip self-citations, pull 8–12 verbatim citing quotes." },
+        { id: "s2t4", owner: "Recommenders", text: "Day 25–28: Lock commitments from 3 Dependent writers (ATS CEO/VP, ATS Tech Manager, Dr. Daniel Foti)." }
+      ]
+    },
+    {
+      id: "sp3",
+      title: "Sprint 3 (Days 29–42): ITherm Finish, Independent Outreach & Feb White Paper",
+      dates: "Jan 29 – Feb 11, 2027",
+      pillar: "Judging + Independent Letters",
+      tasks: [
+        { id: "s3t1", owner: "Dinesh", text: "Day 29–39 (Feb 8 deadline): Submit all IEEE ITherm 2027 reviews + archive Invite/Portal/Thank-You PDFs." },
+        { id: "s3t2", owner: "Dinesh", text: "Day 35–42 (Feb 9): Confirm ASME SHTC & FEDSM 2027 paper assignments (target 4–6 papers)." },
+        { id: "s3t3", owner: "Dinesh", text: "Day 32–40: Email 6–7 Independent citing authors / external thermal leads with 1-page technical summary; lock 3 commits." },
+        { id: "s3t4", owner: "Dinesh", text: "Day 35–42: Publish ATS White Paper #2 (Feb) + finalize ATS Webinar #1 landing page & registration link." }
+      ]
+    },
+    {
+      id: "sp4",
+      title: "Sprint 4 (Days 43–56): ASME Reviews, Trade Press & FlowAgents Proof",
+      dates: "Feb 12 – Feb 25, 2027",
+      pillar: "Crit 4 + Crit 5 + Backup Crit 3",
+      tasks: [
+        { id: "s4t1", owner: "Dinesh", text: "Day 43–52: Complete first batch of ASME SHTC/FEDSM reviews early (cumulative target: 7–8 completed reviews)." },
+        { id: "s4t2", owner: "Dinesh", text: "Day 45–54: Deliver tailored talking-points memos + CV scaffolds to all 6 recommenders." },
+        { id: "s4t3", owner: "Dinesh", text: "Day 48–56: Export FlowAgents (flowagents.dev) analytics, GitHub metrics, and collect 3+ unaffiliated engineer testimonials." },
+        { id: "s4t4", owner: "Dinesh", text: "Day 48–56: Pitch Electronics Cooling / Data Center Dynamics / Engineering.com for an independent editorial profile." }
+      ]
+    },
+    {
+      id: "sp5",
+      title: "Sprint 5 (Days 57–70): Hit 10+ Reviews, ATS Webinar #1 & Mar White Paper",
+      dates: "Feb 26 – Mar 11, 2027",
+      pillar: "Judging Lock + Crit 7 Showcase",
+      tasks: [
+        { id: "s5t1", owner: "Dinesh", text: "Day 57–68 (Mar 9 deadline): Finish all ASME SHTC & FEDSM reviews; reach 10–12 completed reviews total." },
+        { id: "s5t2", owner: "Dinesh", text: "Day 60–70: Deliver ATS Webinar #1 (March); save registration list count, attendee count, slide deck, and Q&A metrics." },
+        { id: "s5t3", owner: "Dinesh", text: "Day 62–70: Publish ATS White Paper #3 (Mar) & archive PDF + download/readership stats." },
+        { id: "s5t4", owner: "Attorney", text: "Day 60–70: Request Written Advisory Opinion / Peer-Group Consultation (8 CFR § 214.2(o)(5))." }
+      ]
+    },
+    {
+      id: "sp6",
+      title: "Sprint 6 (Days 71–84): Lock 6 Signed Letters & ATS Critical Role Packet",
+      dates: "Mar 12 – Mar 25, 2027",
+      pillar: "Crit 5 + Crit 7 Lock",
+      tasks: [
+        { id: "s6t1", owner: "Recommenders", text: "Day 71–80: Collect all 6 signed recommendation letters on official letterhead + attached 2–4 page CVs." },
+        { id: "s6t2", owner: "ATS / HR", text: "Day 71–82: Finalize signed ATS Executive Declaration (bridging MTS 2 title), org chart, and redacted cold-plate CFD samples." },
+        { id: "s6t3", owner: "Dinesh", text: "Day 75–84: Finalize Master Judging Exhibit (Ex. 4.1–4.12) + WoS/Elsevier certificates + March Citation Dossier." }
+      ]
+    },
+    {
+      id: "sp7",
+      title: "Sprint 7 (Days 85–98): Apr White Paper, Advisory Opinion & Legal Brief",
+      dates: "Mar 26 – Apr 8, 2027",
+      pillar: "Petition Assembly",
+      tasks: [
+        { id: "s7t1", owner: "Attorney", text: "Day 85–94: Receive signed Written Advisory Opinion & finalize 20–30 page Kazarian two-step Legal Brief." },
+        { id: "s7t2", owner: "Dinesh", text: "Day 85–96: Publish ATS White Paper #4 (Apr) + lock final April Google Scholar / OpenAlex citation snapshot." },
+        { id: "s7t3", owner: "Attorney", text: "Day 90–98: Run adversarial RFE Red-Team Audit on all 6 Tabs (A–F); fix any gaps immediately." }
+      ]
+    },
+    {
+      id: "sp8",
+      title: "Sprint 8 (Days 99–120): Signatures, O-1A Filing & 15-Day Premium Clock",
+      dates: "Apr 9 – Apr 30, 2027",
+      pillar: "Filing & 120-Day Finish",
+      tasks: [
+        { id: "s8t1", owner: "ATS / HR", text: "Day 99–104: Sign Form I-129, O/P Supplement, Form I-907 (Premium Processing) & cut USCIS fee checks." },
+        { id: "s8t2", owner: "Attorney", text: "Day 102–110 (Apr 12–20): Ship complete tabbed O-1A petition via FedEx/UPS; log USCIS Receipt Notice." },
+        { id: "s8t3", owner: "Dinesh", text: "Day 111–120: Track 15-business-day Premium Processing clock; prepare Webinar #2 outline for May/June." }
+      ]
+    },
+    {
+      id: "sp9",
+      title: "Post-120d (May – June 2027): Approval Window & ATS Webinar #2",
+      dates: "May 1 – Jun 30, 2027",
+      pillar: "Adjudication & Webinar #2",
+      tasks: [
+        { id: "s9t1", owner: "Attorney", text: "Early–Mid May: Receive O-1A approval notice (or respond within 30 days if RFE using preserved Q2 evidence)." },
+        { id: "s9t2", owner: "Dinesh", text: "May/June: Deliver ATS Webinar #2 (Thermal Validation, DFM & Automated CFD) + continue monthly white papers." }
+      ]
+    }
+  ]
 };

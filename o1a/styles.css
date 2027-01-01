@@ -431,6 +431,56 @@ dialog.modal::backdrop { background: rgba(0, 0, 0, 0.7); }
 }
 .toast.show { opacity: 1; }
 
+.sprint-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.evidence-box {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.evidence-box h4 {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--accent-2);
+}
+
+.evidence-add-row {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.evidence-add-row input {
+  flex: 1;
+  min-width: 0;
+}
+
+.evidence-list {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.evidence-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 0.32rem 0.55rem;
+  font-size: 0.8rem;
+}
+
 @media (max-width: 900px) {
-  .hero, .criteria-grid, .two-col, .letters-grid { grid-template-columns: 1fr; }
+  .hero, .criteria-grid, .two-col, .letters-grid, .sprint-grid { grid-template-columns: 1fr; }
 }

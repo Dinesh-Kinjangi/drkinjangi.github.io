@@ -6,6 +6,9 @@
     return {
       tasksDone: {},
       exhibitsDone: {},
+      sprintTasksDone: {},
+      sprintEvidence: {},
+      atsDeliverables: D.atsDeliverables.map((a) => ({ ...a })),
       reviews: D.initialReviews.map((r) => ({ ...r })),
       letters: D.letters.map((l) => ({ ...l })),
     };
@@ -19,6 +22,9 @@
       return {
         tasksDone: parsed.tasksDone || {},
         exhibitsDone: parsed.exhibitsDone || {},
+        sprintTasksDone: parsed.sprintTasksDone || {},
+        sprintEvidence: parsed.sprintEvidence || {},
+        atsDeliverables: Array.isArray(parsed.atsDeliverables) ? parsed.atsDeliverables : D.atsDeliverables.map((a) => ({ ...a })),
         reviews: Array.isArray(parsed.reviews) ? parsed.reviews : D.initialReviews,
         letters: Array.isArray(parsed.letters) ? parsed.letters : D.letters,
       };
@@ -348,6 +354,123 @@
       .join("");
   }
 
+  // Render 2-Week Sprints & ATS Deliverables
+  const sprintFilter = document.getElementById("sprint-filter");
+  sprintFilter.addEventListener("change", renderSprints);
+
+  const ATS_STATUSES = ["Planned", "Drafting", "Published / Delivered", "Evidence Saved"];
+  function renderSprints() {
+    const atsBody = document.getElementById("ats-deliverables-tbody");
+    atsBody.innerHTML = "";
+    state.atsDeliverables.forEach((item, idx) => {
+      const tr = document.createElement("tr");
+      tr.innerHTML = `
+        <td><strong>${item.title}</strong></td>
+        <td>${item.month}</td>
+        <td><span class="muted">${item.criterion}</span></td>
+        <td>
+          <select class="ats-status">
+            ${ATS_STATUSES.map((s) => `<option ${item.status === s ? "selected" : ""}>${s}</option>`).join("")}
+          </select>
+        </td>
+        <td><input type="text" class="ats-metrics" value="${item.metrics || ""}" placeholder="URL, downloads, attendees..." /></td>
+      `;
+      tr.querySelector(".ats-status").addEventListener("change", (e) => {
+        state.atsDeliverables[idx].status = e.target.value;
+        save();
+      });
+      tr.querySelector(".ats-metrics").addEventListener("input", (e) => {
+        state.atsDeliverables[idx].metrics = e.target.value;
+        save();
+      });
+      atsBody.appendChild(tr);
+    });
+
+    const wrap = document.getElementById("sprints-container");
+    wrap.innerHTML = "";
+    const onlyPending = sprintFilter.value === "pending";
+
+    D.sprints.forEach((sp) => {
+      const allDone = sp.tasks.every((t) => !!state.sprintTasksDone[t.id]);
+      if (onlyPending && allDone) return;
+
+      const evList = state.sprintEvidence[sp.id] || [];
+      const card = document.createElement("div");
+      card.className = "phase-card";
+      card.innerHTML = `
+        <div class="phase-head">
+          <div>
+            <h3>${sp.title}</h3>
+            <span class="muted">Focus: ${sp.pillar}</span>
+          </div>
+          <span class="phase-dates">${sp.dates}</span>
+        </div>
+        <div class="sprint-grid">
+          <div class="task-list"></div>
+          <div class="evidence-box">
+            <h4>Evidence Locker (${evList.length} saved)</h4>
+            <div class="evidence-add-row">
+              <input type="text" class="ev-input" placeholder="Paste PDF name, email subject, URL, or metric..." />
+              <button type="button" class="btn small ev-add-btn">Save</button>
+            </div>
+            <div class="evidence-list"></div>
+          </div>
+        </div>
+      `;
+
+      const taskList = card.querySelector(".task-list");
+      sp.tasks.forEach((t) => {
+        const done = !!state.sprintTasksDone[t.id];
+        const row = document.createElement("label");
+        row.className = `task-item ${done ? "done" : ""}`;
+        row.innerHTML = `
+          <input type="checkbox" ${done ? "checked" : ""} />
+          <span class="task-text">${t.text}</span>
+          <span class="owner-tag">${t.owner}</span>
+        `;
+        row.querySelector("input").addEventListener("change", (e) => {
+          state.sprintTasksDone[t.id] = e.target.checked;
+          save();
+          renderSprints();
+        });
+        taskList.appendChild(row);
+      });
+
+      const evInput = card.querySelector(".ev-input");
+      const addEv = () => {
+        const val = evInput.value.trim();
+        if (!val) return;
+        state.sprintEvidence[sp.id] = [...(state.sprintEvidence[sp.id] || []), val];
+        save();
+        renderSprints();
+        toast("Evidence saved to sprint locker");
+      };
+      card.querySelector(".ev-add-btn").addEventListener("click", addEv);
+      evInput.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+          e.preventDefault();
+          addEv();
+        }
+      });
+
+      const evContainer = card.querySelector(".evidence-list");
+      evList.forEach((entry, eIdx) => {
+        const row = document.createElement("div");
+        row.className = "evidence-item";
+        row.innerHTML = `<span></span><button type="button" class="btn ghost small">✕</button>`;
+        row.querySelector("span").textContent = entry;
+        row.querySelector("button").addEventListener("click", () => {
+          state.sprintEvidence[sp.id].splice(eIdx, 1);
+          save();
+          renderSprints();
+        });
+        evContainer.appendChild(row);
+      });
+
+      wrap.appendChild(card);
+    });
+  }
+
   // Metrics
   function updateMetrics() {
     const totalTasks = D.phases.reduce((acc, p) => acc + p.tasks.length, 0);
@@ -399,6 +522,9 @@
       state = {
         tasksDone: parsed.tasksDone || {},
         exhibitsDone: parsed.exhibitsDone || {},
+        sprintTasksDone: parsed.sprintTasksDone || {},
+        sprintEvidence: parsed.sprintEvidence || {},
+        atsDeliverables: Array.isArray(parsed.atsDeliverables) ? parsed.atsDeliverables : state.atsDeliverables,
         reviews: Array.isArray(parsed.reviews) ? parsed.reviews : state.reviews,
         letters: Array.isArray(parsed.letters) ? parsed.letters : state.letters,
       };
@@ -407,6 +533,7 @@
       renderReviews();
       renderLetters();
       renderExhibitsAndRfe();
+      renderSprints();
       toast("Backup imported");
     } catch {
       toast("Invalid JSON backup");
@@ -420,6 +547,7 @@
     renderReviews();
     renderLetters();
     renderExhibitsAndRfe();
+    renderSprints();
     toast("Progress reset");
   });
 
@@ -428,5 +556,6 @@
   renderReviews();
   renderLetters();
   renderExhibitsAndRfe();
+  renderSprints();
   updateMetrics();
 })();
