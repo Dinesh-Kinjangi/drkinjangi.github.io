@@ -244,7 +244,7 @@
         <td><strong>${t.venue}</strong></td>
         <td>${t.type}</td>
         <td>${t.window}</td>
-        <td>${t.action}</td>
+        <td>${t.action} ${t.url ? `<br /><a class="btn small secondary" style="margin-top:0.35rem;text-decoration:none;" href="${t.url}" target="_blank" rel="noreferrer">Open Portal →</a>` : ""}</td>
       </tr>`
       )
       .join("");

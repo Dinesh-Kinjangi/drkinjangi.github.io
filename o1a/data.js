@@ -184,13 +184,13 @@ window.O1A_DATA = {
   ],
 
   reviewTargets: [
-    { venue: "IEEE ITherm 2027", type: "Conference", window: "Drafts due Jan 4 · Reviews due Feb 8, 2027", action: "Email Track Chairs in Week 1 (Liquid Cooling / Cold Plates / CFD)" },
-    { venue: "ASME SHTC 2027", type: "Conference", window: "Papers due Feb 2 · Reviews Feb 9 – Mar 9, 2027", action: "Register + pitch Electronics Cooling & Convective Heat Transfer chairs" },
-    { venue: "ASME FEDSM 2027", type: "Conference", window: "Papers due Feb 2 · Reviews Feb 9 – Mar 9, 2027", action: "Pitch Turbulence / Coherent Structures / Wind Wakes symposia" },
-    { venue: "IEEE Access / IEEE TCPMT", type: "Journal (Q1/Q2)", window: "14–30 day turnaround", action: "Update IEEE reviewer portal + email 5–8 Associate Editors" },
-    { venue: "Applied Thermal Eng. / Int. J. Heat & Mass Transfer", type: "Journal (Q1)", window: "14–28 day turnaround", action: "Use Elsevier Reviewer Hub + direct email to Handling Editors" },
-    { venue: "JFM / Physical Review Fluids", type: "Journal (Q1 Flagship)", window: "21–30 day turnaround", action: "Email AEs who handled your 2023/2025 papers offering 14-day reviews" },
-    { venue: "ASME J. Electronic Packaging / JFE", type: "Journal", window: "21–35 day turnaround", action: "Register in ASME/Wiley portal with cold-plate & turbulence keywords" }
+    { venue: "Elsevier Reviewer Hub (Applied Thermal Eng., Int. J. Heat & Mass Transfer)", type: "Volunteer Portal (Q1)", window: "14–28 day turnaround", action: "Sign in with Elsevier/ORCID → click 'Volunteer to Review' → pick thermal/CFD papers", url: "https://reviewerhub.elsevier.com/" },
+    { venue: "ASME Journal Tool (J. Electronic Packaging, JHMT, JFE)", type: "Journal Portal", window: "21–35 day turnaround", action: "Create/update profile & add keywords: cold plate, liquid cooling, turbulence, CFD", url: "https://journaltool.asme.org/" },
+    { venue: "ASME SHTC & FEDSM 2027", type: "Conference", window: "Papers due Feb 2 · Reviews Feb 9 – Mar 9", action: "Email Electronics Cooling / Turbulence Track Chairs to volunteer as reviewer", url: "https://event.asme.org/SHTC" },
+    { venue: "IEEE ITherm 2027", type: "Conference", window: "Drafts due Jan 4 · Reviews due Feb 8", action: "Email Track Chairs (Liquid Cooling / Cold Plates / CFD) offering 7-day reviews", url: "https://ieee-itherm.net/" },
+    { venue: "Journal of Fluid Mechanics (JFM — ScholarOne)", type: "Journal (Q1 Flagship)", window: "21–30 day turnaround", action: "Log in (you're already an author) → update keywords & email your handling AE", url: "https://mc.manuscriptcentral.com/jfm" },
+    { venue: "Physical Review Fluids (APS)", type: "Journal (Q1 Flagship)", window: "21–30 day turnaround", action: "Update referee profile (already an author) & email handling editor", url: "https://authors.aps.org/Submissions/" },
+    { venue: "MDPI Reviewer Board (Energies, Fluids — cap 1–2)", type: "Fast Buffer Portal", window: "7–14 day turnaround", action: "Apply for Reviewer Board + volunteer on open manuscripts (keep ≤2 of 10 total)", url: "https://susy.mdpi.com/volunteer_reviewer_info/view" }
   ],
 
   initialReviews: [
