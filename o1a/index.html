@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>O-1A Command Center — Dinesh Kumar Kinjangi, Ph.D.</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="hero-main">
+        <div class="eyebrow">USCIS O-1A Extraordinary Ability · STEM Petition War Room</div>
+        <h1>Dinesh Kumar Kinjangi, Ph.D. — O-1A Command Center</h1>
+        <p class="subtitle">
+          <strong>Current Role:</strong> MTS 2, Advanced Thermal Solutions (ATS), Norwood, MA &nbsp;·&nbsp;
+          <strong>Field:</strong> CFD &amp; Advanced Thermal Management for High-Power Electronics &amp; Turbulent Flows
+        </p>
+        <div class="scholar-strip">
+          <span class="pill">Google Scholar: <strong>41 citations</strong></span>
+          <span class="pill">h-index: <strong>3</strong> · i10-index: <strong>2</strong></span>
+          <span class="pill">JFM (2023) · TAML (2024) · Phys. Rev. Fluids (2025)</span>
+          <span class="pill">Target Filing: <strong>Apr 12 – May 3, 2027</strong> (15-day Premium)</span>
+        </div>
+      </div>
+
+      <div class="hero-metrics">
+        <div class="metric-card">
+          <span class="metric-label">Overall Readiness</span>
+          <strong class="metric-value" id="readiness-pct">0%</strong>
+          <div class="progress-track"><div class="progress-fill" id="readiness-bar"></div></div>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Judging Reviews</span>
+          <strong class="metric-value" id="reviews-count">0 / 10</strong>
+          <span class="metric-sub">Target: 8–12 by Mar 31</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Signed Letters</span>
+          <strong class="metric-value" id="letters-count">0 / 6</strong>
+          <span class="metric-sub">3 Indep. + 3 Dep.</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Exhibits Ready</span>
+          <strong class="metric-value" id="exhibits-count">0 / 0</strong>
+          <span class="metric-sub">Tabs A–F</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <div class="tabs-wrap">
+        <div role="tablist" aria-label="O-1A Workspace Sections" class="tablist">
+          <button type="button" role="tab" id="tab-overview" aria-selected="true" data-tab="overview">1. Strategy &amp; Criteria</button>
+          <button type="button" role="tab" id="tab-timeline" aria-selected="false" data-tab="timeline">2. 16-Week Plan</button>
+          <button type="button" role="tab" id="tab-judging" aria-selected="false" data-tab="judging">3. Peer Review Blitz</button>
+          <button type="button" role="tab" id="tab-letters" aria-selected="false" data-tab="letters">4. 6 Expert Letters</button>
+          <button type="button" role="tab" id="tab-exhibits" aria-selected="false" data-tab="exhibits">5. Exhibits &amp; RFE Red-Team</button>
+        </div>
+      </div>
+      <div class="toolbar-actions">
+        <button type="button" class="btn secondary" id="export-btn">Export JSON</button>
+        <label class="btn secondary file-btn">
+          Import JSON
+          <input type="file" id="import-input" accept="application/json" hidden />
+        </label>
+        <button type="button" class="btn ghost" id="reset-btn">Reset</button>
+      </div>
+    </div>
+
+    <main>
+      <section role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+        <div class="panel-inner">
+          <div class="alert-banner">
+            <div>
+              <strong>Filing Architecture Note (ATS + FlowAgents):</strong>
+              Employer-sponsored Form I-129 by <strong>ATS (Norwood, MA)</strong> covers W-2 engineering duties only.
+              Keep <code>flowagents.dev</code> strictly unpaid/open-source under an ATS O-1A (or file via a US Agent under <code>8 CFR § 214.2(o)(2)(iv)(E)</code> if monetized).
+            </div>
+          </div>
+
+          <h2 class="section-title">Top 4 Target Criteria + 2 Backups (Need 3+ of 8 + Step 2 Totality)</h2>
+          <div class="criteria-grid" id="criteria-grid"></div>
+
+          <h2 class="section-title">Verified Google Scholar &amp; Portfolio Anchor</h2>
+          <div class="two-col">
+            <div class="card">
+              <h3>Peer-Reviewed Publications (41 Citations)</h3>
+              <ul class="clean-list" id="publications-list"></ul>
+            </div>
+            <div class="card">
+              <h3>Expert Agent Panel Guidance</h3>
+              <div class="agent-box">
+                <div class="agent-badge lawyer">USCIS O-1A Attorney</div>
+                <p>Anchor Step 1 on <strong>Authorship (6)</strong>, <strong>Judging (4)</strong>, <strong>Critical Role at ATS (7)</strong>, and <strong>Original Contributions (5)</strong>. Never rely on 41 citations alone—pair them with year-normalized percentiles, ATS cold-plate commercial impact, and 4+ independent expert letters.</p>
+              </div>
+              <div class="agent-box">
+                <div class="agent-badge reviewer">Peer Review &amp; Impact Strategist</div>
+                <p>Use <strong>IEEE ITherm 2027</strong> (due Jan 4 / reviews Feb 8) and <strong>ASME SHTC &amp; FEDSM 2027</strong> (due Feb 2 / reviews Mar 9) plus fast IEEE/Elsevier/ASME journals to lock <strong>8–12 completed reviews</strong> with 4-part USCIS proof before March 31.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="panel-timeline" aria-labelledby="tab-timeline" hidden>
+        <div class="panel-inner">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">16-Week Execution Roadmap (Jan 1 → May 21, 2027)</h2>
+              <p class="muted">Check off milestones as you go. All progress auto-saves locally in your browser.</p>
+            </div>
+            <div class="filter-row">
+              <select id="timeline-filter-owner" aria-label="Filter by owner">
+                <option value="all">All Owners</option>
+                <option value="Dinesh">Dinesh</option>
+                <option value="ATS / HR">ATS / HR</option>
+                <option value="Attorney">Attorney</option>
+                <option value="Recommenders">Recommenders</option>
+              </select>
+              <select id="timeline-filter-status" aria-label="Filter by status">
+                <option value="all">All Status</option>
+                <option value="pending">Pending Only</option>
+                <option value="done">Completed Only</option>
+              </select>
+            </div>
+          </div>
+          <div id="timeline-container" class="phases-stack"></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="panel-judging" aria-labelledby="tab-judging" hidden>
+        <div class="panel-inner">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">Judging Tracker (Target: 8–12 Completed Reviews by Mar 31)</h2>
+              <p class="muted">USCIS rejects raw invitations. Every entry needs all 4 proof items: Invite + Portal Completed + Thank-You/Cert + Venue IF/Board.</p>
+            </div>
+            <div class="filter-row">
+              <button type="button" class="btn secondary" id="copy-editor-pitch-btn">Copy Editor Outreach Email</button>
+              <button type="button" class="btn" id="add-review-btn">+ Add Review</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>My Logged Peer Reviews</h3>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Venue / Journal</th>
+                    <th>Paper ID</th>
+                    <th>Status</th>
+                    <th>Completed</th>
+                    <th>4-Part USCIS Proof</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody id="reviews-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top: 1rem;">
+            <h3>High-Yield 2027 Review Targets (Exact Deadlines)</h3>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Venue</th>
+                    <th>Type</th>
+                    <th>2027 Window / Turnaround</th>
+                    <th>Best Fit / Action</th>
+                  </tr>
+                </thead>
+                <tbody id="targets-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="panel-letters" aria-labelledby="tab-letters" hidden>
+        <div class="panel-inner">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">6-Letter Portfolio (3 Dependent + 3 Independent)</h2>
+              <p class="muted">Independent writers must have zero co-authorship, shared advisor, or shared employer with you.</p>
+            </div>
+            <button type="button" class="btn secondary" id="copy-recommender-pitch-btn">Copy Independent Recommender Email</button>
+          </div>
+          <div class="letters-grid" id="letters-grid"></div>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="panel-exhibits" aria-labelledby="tab-exhibits" hidden>
+        <div class="panel-inner">
+          <div class="two-col">
+            <div>
+              <h2 class="section-title">USCIS Exhibit Binder (Tabs A–F)</h2>
+              <div id="exhibits-container" class="phases-stack"></div>
+            </div>
+            <div>
+              <h2 class="section-title">RFE Red-Team Audit (Attorney Playbook)</h2>
+              <div id="rfe-container" class="phases-stack"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Native accessible modal dialog -->
+  <dialog id="detail-dialog" class="modal">
+    <div class="modal-head">
+      <h3 id="dialog-title">Details</h3>
+      <button type="button" class="btn ghost" id="dialog-close" aria-label="Close dialog">✕</button>
+    </div>
+    <div id="dialog-body" class="modal-body"></div>
+  </dialog>
+
+  <dialog id="review-dialog" class="modal">
+    <div class="modal-head">
+      <h3>Add Peer Review</h3>
+      <button type="button" class="btn ghost" id="review-dialog-close" aria-label="Close dialog">✕</button>
+    </div>
+    <form id="review-form" class="modal-body form-grid">
+      <label>Venue / Journal
+        <input type="text" name="venue" required placeholder="e.g., IEEE ITherm 2027 or Applied Thermal Engineering" />
+      </label>
+      <label>Manuscript / Paper ID
+        <input type="text" name="paperId" required placeholder="e.g., ITHERM-2027-0142" />
+      </label>
+      <label>Status
+        <select name="status">
+          <option value="Invited">Invited</option>
+          <option value="In Progress">In Progress</option>
+          <option value="Completed">Completed</option>
+        </select>
+      </label>
+      <label>Completion Date
+        <input type="date" name="completedDate" />
+      </label>
+      <div class="modal-actions">
+        <button type="submit" class="btn">Save Review</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
